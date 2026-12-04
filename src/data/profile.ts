@@ -54,7 +54,28 @@ export const projects: {
   details: string[];
   visual: Visual;
   dark?: boolean;
+  images?: { src: string; alt: string }[]; // real screenshots in public/projects/
 }[] = [
+    {
+      title: "Jadibejo 2.0",
+      summary:
+        "Business ecosystem platform connecting entrepreneurs, investors, academics and practitioners across Indonesia — from idea submission and mentoring to investor pitches and funding, plus a community feed.",
+      tags: ["Platform", "Community feed", "ID / EN", "Dark mode"],
+      context: "PT Trisan Esa Cipta",
+      role: "Fullstack Developer",
+      details: [
+        "Second generation of the Jadibejo platform, rebuilt with a public landing page, onboarding and a full member dashboard.",
+        "Guided idea journey in four stages: submission, mentoring by practitioners or academics, presentation to investors and funding follow-up.",
+        "Community features: social feed with @mentions, trending hashtags, people to follow, events, articles, showcase, direct messages and My Ideas.",
+        "Google sign-in or email login, profile-completion prompts, and a bilingual (Bahasa Indonesia / English) interface with light and dark themes.",
+      ],
+      visual: "dashboard",
+      images: [
+        { src: "projects/jadibejo-2-landing.webp", alt: "Jadibejo 2.0 landing page: connecting entrepreneurs, investors, academics and practitioners" },
+        { src: "projects/jadibejo-2-login.webp", alt: "Jadibejo 2.0 login page showing the four-stage idea journey" },
+        { src: "projects/jadibejo-2-feed.webp", alt: "Jadibejo 2.0 member feed with trending topics, people to follow and upcoming events" },
+      ],
+    },
     {
       title: "Esmart Predictive Test",
       summary:
@@ -131,7 +152,7 @@ export const projects: {
       visual: "landing",
     },
     {
-      title: "Investor Match",
+      title: "Jadibejo 1.0",
       summary:
         "Dynamic platform connecting entrepreneurs with investors, with asynchronous features for a smoother UX.",
       tags: ["Laravel 10", "Blade", "SASS"],
@@ -222,7 +243,8 @@ export const experience: Role[] = [
     ],
     tags: ["Laravel", "Inertia.js", "Vue", "React", "Astro", "Filament", "Express", "TypeORM", "PostgreSQL", "SolidJS", "FastAPI", "CapacitorJS"],
     projects: [
-      "Investor Match",
+      "Jadibejo 2.0",
+      "Jadibejo 1.0",
       "Housing Sales Platform",
       "Face-ID Attendance",
       "Esmart Predictive Test",

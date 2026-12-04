@@ -194,7 +194,8 @@ p { margin: 0; }
     position: relative; height: 234px; border-bottom: 1px solid var(--line); overflow: hidden;
     transition: height .5s cubic-bezier(.2, .8, .2, 1);
 }
-.mockup { transition: transform .5s ease; }
+.mockup, .shot-img { transition: transform .5s ease; }
+.shot-img { width: 100%; height: 100%; display: block; object-fit: cover; object-position: 30% top; }
 .badge {
     position: absolute; top: 32px; left: 32px; z-index: 1; padding: 8px 18px; border-radius: 999px;
     background: rgba(255, 255, 255, .92); backdrop-filter: blur(6px); color: var(--ink);
@@ -233,7 +234,7 @@ p { margin: 0; }
     .project:hover .project-body { padding: 40px 42px 44px; }
     .project:hover .project-title { font-size: 32px; letter-spacing: -.02em; }
     .project:hover .clamp { -webkit-line-clamp: 6; }
-    .project:hover .mockup { transform: scale(1.03); }
+    .project:hover .mockup, .project:hover .shot-img { transform: scale(1.03); }
 }
 
 /* project modal */
@@ -256,6 +257,17 @@ html:has(.modal[open]) { overflow: hidden; }
 }
 .modal-close:hover { background: var(--ink); color: #fff; }
 .modal-shot { height: 260px; border-bottom: 1px solid var(--line); overflow: hidden; }
+.modal-shot-img { height: auto; aspect-ratio: 1919 / 912; background: var(--soft); }
+.modal-shot-img img { width: 100%; height: 100%; display: block; object-fit: cover; object-position: top; }
+.gallery-thumbs { display: flex; gap: 10px; padding: 12px 48px; border-bottom: 1px solid var(--line); background: var(--card); }
+.gallery-thumb {
+    width: 96px; aspect-ratio: 1919 / 912; padding: 0; border-radius: 8px; overflow: hidden; cursor: pointer;
+    border: 2px solid transparent; opacity: .6; background: var(--soft); transition: opacity .2s, border-color .2s;
+}
+.gallery-thumb img { width: 100%; height: 100%; display: block; object-fit: cover; }
+.gallery-thumb:hover { opacity: 1; }
+.gallery-thumb.active { opacity: 1; border-color: var(--ink); }
+.gallery-thumb:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
 .modal-body { padding: 40px 48px 44px; }
 .modal-title { margin-top: 10px; font-family: var(--display); font-weight: 700; font-size: 36px; letter-spacing: -.02em; }
 .modal-summary { margin-top: 16px; font-size: 17px; line-height: 1.65; color: var(--muted); }
@@ -384,6 +396,8 @@ html:has(.modal[open]) { overflow: hidden; }
     .stack-col { position: static; }
     .modal { border-radius: 22px; max-height: calc(100vh - 24px); }
     .modal-shot { height: 200px; }
+    .modal-shot-img { height: auto; }
+    .gallery-thumbs { padding: 10px 24px; }
     .modal-body { padding: 28px 24px 30px; }
     .modal-title { font-size: 28px; }
     .modal-actions .btn { width: 100%; justify-content: center; }

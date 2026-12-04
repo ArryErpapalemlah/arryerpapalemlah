@@ -122,7 +122,9 @@ const years = Math.floor((Date.now() - new Date(profile.careerStart).getTime()) 
           >
             <div class="shot">
               <span class="badge">Case study</span>
-              <Mockup variant={p.visual} dark={p.dark} />
+              {p.images?.length
+                ? <img class="shot-img" src={`${base}${p.images[0].src}`} alt={p.images[0].alt} loading="lazy" decoding="async" />
+                : <Mockup variant={p.visual} dark={p.dark} />}
             </div>
             <div class="project-body">
               <div class="eyebrow">{p.context}</div>

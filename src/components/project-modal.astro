@@ -4,6 +4,7 @@
 import Icon from "./Icon.astro";
 import Mockup from "./Mockup.astro";
 import { profile, projects } from "../data/profile";
+const base = import.meta.env.BASE_URL.replace(/\/?$/, "/");
 ---
 
 <dialog class="modal" id="projectModal" aria-labelledby="projectModalTitle">
@@ -11,7 +12,24 @@ import { profile, projects } from "../data/profile";
 
   {projects.map((p, i) => (
     <article class="modal-item" data-project-detail={i} hidden>
-      <div class="modal-shot"><Mockup variant={p.visual} dark={p.dark} /></div>
+      {p.images?.length ? (
+        <div class="modal-gallery">
+          <div class="modal-shot modal-shot-img">
+            <img data-gallery-main src={`${base}${p.images[0].src}`} alt={p.images[0].alt} decoding="async" />
+          </div>
+          {p.images.length > 1 && (
+            <div class="gallery-thumbs">
+              {p.images.map((im, n) => (
+                <button type="button" class={`gallery-thumb${n === 0 ? " active" : ""}`} data-gallery-thumb data-src={`${base}${im.src}`} data-alt={im.alt} aria-label={`Screenshot ${n + 1} of ${p.images!.length}`}>
+                  <img src={`${base}${im.src}`} alt="" loading="lazy" decoding="async" />
+                </button>
+              ))}
+            </div>
+          )}
+        </div>
+      ) : (
+        <div class="modal-shot"><Mockup variant={p.visual} dark={p.dark} /></div>
+      )}
       <div class="modal-body">
         <div class="eyebrow">{p.context} · {p.role}</div>
         <h2 class="modal-title" id={i === 0 ? "projectModalTitle" : undefined}>{p.title}</h2>
@@ -67,6 +85,19 @@ import { profile, projects } from "../data/profile";
         open(i);
       }
     });
+  });
+
+  // screenshot gallery: thumbnails swap the main image
+  modal.querySelectorAll<HTMLElement>(".modal-gallery").forEach((g) => {
+    const main = g.querySelector<HTMLImageElement>("[data-gallery-main]")!;
+    const thumbs = [...g.querySelectorAll<HTMLButtonElement>("[data-gallery-thumb]")];
+    thumbs.forEach((t) =>
+      t.addEventListener("click", () => {
+        main.src = t.dataset.src!;
+        main.alt = t.dataset.alt ?? "";
+        thumbs.forEach((x) => x.classList.toggle("active", x === t));
+      })
+    );
   });
 
   modal.querySelectorAll("[data-close]").forEach((b) => b.addEventListener("click", () => modal.close()));
