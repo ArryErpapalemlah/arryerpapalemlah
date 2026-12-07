@@ -200,7 +200,7 @@ export const projects: {
       title: "Hardware Diagnosis App",
       summary:
         "Android expert system that diagnoses computer hardware failures, backed by a CodeIgniter 3 REST API.",
-      tags: ["Kotlin", "CodeIgniter", "MySQL"],
+      tags: ["Kotlin", "PHP", "MySQL", "CodeIgniter 3"],
       context: "Marco IT Solution · Thesis",
       role: "Android Developer",
       details: [
@@ -209,6 +209,13 @@ export const projects: {
         "Undergraduate thesis compared Bayes' theorem and Dempster-Shafer methods for the diagnosis.",
       ],
       visual: "mobile",
+      images: [
+        { src: "projects/hardware-diagnosis-home.webp", alt: "Hardware Diagnosis App splash screen with Start Diagnosa and admin login" },
+        { src: "projects/hardware-diagnosis-dashboard.webp", alt: "Hardware Diagnosis App dashboard with consultation, damage information and about menus" },
+        { src: "projects/hardware-diagnosis-device.webp", alt: "Choosing between desktop and laptop diagnosis" },
+        { src: "projects/hardware-diagnosis-symptoms.webp", alt: "Symptom checklist for a desktop diagnosis, each with a confidence value" },
+        { src: "projects/hardware-diagnosis-result.webp", alt: "Laptop diagnosis result using Bayes' theorem, showing the likely fault and its percentage" },
+      ],
     },
   ];
 
