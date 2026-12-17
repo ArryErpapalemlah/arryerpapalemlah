@@ -46,21 +46,3 @@ More details on the [portfolio site](https://arryerpapalemlah.github.io/arryerpa
 English (native) · Bahasa Indonesia (native)
 
 ---
-
-<details>
-<summary>About this repository</summary>
-
-This repository is the source of my portfolio, built with [Astro](https://astro.build) and Tailwind CSS and deployed to GitHub Pages: https://arryerpapalemlah.github.io/arryerpapalemlah/
-
-All content lives in [`src/data/profile.ts`](src/data/profile.ts). The resume download is `public/Arry-Erpapalemlah-CV.pdf`.
-
-| Command           | Action                                   |
-| :---------------- | :--------------------------------------- |
-| `npm install`     | Install dependencies                     |
-| `npm run dev`     | Start the dev server at `localhost:4321` |
-| `npm run build`   | Build the production site to `./dist/`   |
-| `npm run preview` | Preview the build locally                |
-
-Every push to `main` runs `.github/workflows/deploy.yml`, which builds the site and publishes it to GitHub Pages. If you rename the repository, update `base` in `astro.config.mjs` to match.
-
-</details>
