@@ -166,6 +166,11 @@ export const projects: {
       ],
       visual: "dashboard",
       dark: true,
+      images: [
+        { src: "projects/jadibejo-1-feed.webp", alt: "Jadibejo 1.0 public community feed with video posts, search and popular articles" },
+        { src: "projects/jadibejo-1-login.webp", alt: "Jadibejo 1.0 login dialog over the public feed" },
+        { src: "projects/jadibejo-1-dashboard.webp", alt: "Jadibejo 1.0 super admin dashboard with user and idea progress charts, and the news list" },
+      ],
     },
     {
       title: "Construction Monitoring System",
