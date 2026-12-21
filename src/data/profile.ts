@@ -54,7 +54,7 @@ export const projects: {
   details: string[];
   visual: Visual;
   dark?: boolean;
-  images?: { src: string; alt: string }[]; // real screenshots in public/projects/
+  images?: { src: string; alt: string; fit?: "contain" }[]; // real screenshots in public/projects/
 }[] = [
     {
       title: "Jadibejo 2.0",
@@ -138,6 +138,21 @@ export const projects: {
       visual: "store",
     },
     {
+      title: "Architect Division Website",
+      summary:
+        "Landing page for the Architect Division with Astro, backed by Filament (PHP) as the admin system for dynamic content.",
+      tags: ["Astro", "Filament", "PHP"],
+      context: "PT Trisan Esa Cipta",
+      role: "Fullstack Developer",
+      details: [
+        "Static-first landing page built with Astro for performance.",
+        "Integrated Filament (PHP) as the admin/backend so content can be managed dynamically.",
+        "Sister site to the Esmart marketing site, also built with Astro.",
+      ],
+      visual: "landing",
+      dark: true,
+    },
+    {
       title: "Housing Sales Platform",
       summary:
         "Property sales platform with a React + SASS frontend and an Express.js REST API backend.",
@@ -150,6 +165,20 @@ export const projects: {
         "Coordinated development tasks with the team on GitHub to manage features and maintain code quality.",
       ],
       visual: "landing",
+    },
+    {
+      title: "Construction Monitoring System",
+      summary:
+        "Internal office web system for monitoring, reporting and managing construction projects within the Construction Division.",
+      tags: ["Laravel", "Inertia.js", "Vue.js"],
+      context: "PT Trisan Esa Cipta",
+      role: "Fullstack Developer",
+      details: [
+        "Internal system used by the Construction Division to monitor, report on and manage construction projects.",
+        "Built with Laravel, Inertia.js and Vue.js.",
+        "Fixed bugs and resolved technical issues, working in a team-based GitHub repository.",
+      ],
+      visual: "dashboard",
     },
     {
       title: "Jadibejo 1.0",
@@ -170,36 +199,10 @@ export const projects: {
         { src: "projects/jadibejo-1-feed.webp", alt: "Jadibejo 1.0 public community feed with video posts, search and popular articles" },
         { src: "projects/jadibejo-1-login.webp", alt: "Jadibejo 1.0 login dialog over the public feed" },
         { src: "projects/jadibejo-1-dashboard.webp", alt: "Jadibejo 1.0 super admin dashboard with user and idea progress charts, and the news list" },
+        { src: "projects/jadibejo-1-mobile-feed.webp", alt: "Jadibejo 1.0 on mobile: community feed with video posts", fit: "contain" },
+        { src: "projects/jadibejo-1-mobile-login.webp", alt: "Jadibejo 1.0 on mobile: login screen", fit: "contain" },
+        { src: "projects/jadibejo-1-mobile-dashboard.webp", alt: "Jadibejo 1.0 on mobile: admin dashboard with menu shortcuts and a users chart", fit: "contain" },
       ],
-    },
-    {
-      title: "Construction Monitoring System",
-      summary:
-        "Internal office web system for monitoring, reporting and managing construction projects within the Construction Division.",
-      tags: ["Laravel", "Inertia.js", "Vue.js"],
-      context: "PT Trisan Esa Cipta",
-      role: "Fullstack Developer",
-      details: [
-        "Internal system used by the Construction Division to monitor, report on and manage construction projects.",
-        "Built with Laravel, Inertia.js and Vue.js.",
-        "Fixed bugs and resolved technical issues, working in a team-based GitHub repository.",
-      ],
-      visual: "dashboard",
-    },
-    {
-      title: "Architect Division Website",
-      summary:
-        "Landing page for the Architect Division with Astro, backed by Filament (PHP) as the admin system for dynamic content.",
-      tags: ["Astro", "Filament", "PHP"],
-      context: "PT Trisan Esa Cipta",
-      role: "Fullstack Developer",
-      details: [
-        "Static-first landing page built with Astro for performance.",
-        "Integrated Filament (PHP) as the admin/backend so content can be managed dynamically.",
-        "Sister site to the Esmart marketing site, also built with Astro.",
-      ],
-      visual: "landing",
-      dark: true,
     },
     {
       title: "Hardware Diagnosis App",

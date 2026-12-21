@@ -15,12 +15,12 @@ const base = import.meta.env.BASE_URL.replace(/\/?$/, "/");
       {p.images?.length ? (
         <div class="modal-gallery">
           <div class="modal-shot modal-shot-img">
-            <img data-gallery-main src={`${base}${p.images[0].src}`} alt={p.images[0].alt} decoding="async" />
+            <img data-gallery-main data-fit={p.images[0].fit} src={`${base}${p.images[0].src}`} alt={p.images[0].alt} decoding="async" />
           </div>
           {p.images.length > 1 && (
             <div class="gallery-thumbs">
               {p.images.map((im, n) => (
-                <button type="button" class={`gallery-thumb${n === 0 ? " active" : ""}`} data-gallery-thumb data-src={`${base}${im.src}`} data-alt={im.alt} aria-label={`Screenshot ${n + 1} of ${p.images!.length}`}>
+                <button type="button" class={`gallery-thumb${n === 0 ? " active" : ""}`} data-gallery-thumb data-fit={im.fit} data-src={`${base}${im.src}`} data-alt={im.alt} aria-label={`Screenshot ${n + 1} of ${p.images!.length}`}>
                   <img src={`${base}${im.src}`} alt="" loading="lazy" decoding="async" />
                 </button>
               ))}
@@ -95,6 +95,8 @@ const base = import.meta.env.BASE_URL.replace(/\/?$/, "/");
       t.addEventListener("click", () => {
         main.src = t.dataset.src!;
         main.alt = t.dataset.alt ?? "";
+        if (t.dataset.fit) main.dataset.fit = t.dataset.fit;
+        else delete main.dataset.fit;
         thumbs.forEach((x) => x.classList.toggle("active", x === t));
       })
     );
