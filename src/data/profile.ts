@@ -167,7 +167,7 @@ export const projects: {
       visual: "landing",
     },
     {
-      title: "Construction Monitoring System",
+      title: "BangunApp Construction Monitoring",
       summary:
         "Internal office web system for monitoring, reporting and managing construction projects within the Construction Division.",
       tags: ["Laravel", "Inertia.js", "Vue.js"],
@@ -179,6 +179,14 @@ export const projects: {
         "Fixed bugs and resolved technical issues, working in a team-based GitHub repository.",
       ],
       visual: "dashboard",
+      images: [
+        { src: "projects/bangunapp-landing.webp", alt: "BangunApp landing page: manage your construction projects easily" },
+        { src: "projects/bangunapp-login.webp", alt: "BangunApp sign-in screen" },
+        { src: "projects/bangunapp-dashboard.webp", alt: "BangunApp dashboard with personal notes, task list and pending approval, active task and unread notification counters" },
+        { src: "projects/bangunapp-mobile-landing.webp", alt: "BangunApp on mobile: landing page", fit: "contain" },
+        { src: "projects/bangunapp-mobile-dashboard.webp", alt: "BangunApp on mobile: dashboard", fit: "contain" },
+        { src: "projects/bangunapp-mobile-menu.webp", alt: "BangunApp on mobile: side menu with Monitoring Tugas, Permasalahan, Project, Teknik, Jabatan and activity log", fit: "contain" },
+      ],
     },
     {
       title: "Jadibejo 1.0",
