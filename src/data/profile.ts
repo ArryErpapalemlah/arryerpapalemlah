@@ -162,8 +162,8 @@ export const projects: {
         { src: "projects/sod-mobile-menu.webp", alt: "SOD on mobile: navigation menu", fit: "contain" },
         { src: "projects/sod-mobile-portfolio.webp", alt: "SOD on mobile: portfolio list", fit: "contain" },
         { src: "projects/sod-mobile-detail.webp", alt: "SOD on mobile: project detail page", fit: "contain" },
-        { src: "projects/sod-mobile-admin.webp", alt: "SOD admin dashboard on mobile", fit: "contain" },
         { src: "projects/sod-mobile-login.webp", alt: "SOD admin sign-in on mobile", fit: "contain" },
+        { src: "projects/sod-mobile-admin.webp", alt: "SOD admin dashboard on mobile", fit: "contain" },
       ],
     },
     {
