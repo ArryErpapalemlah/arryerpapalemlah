@@ -155,6 +155,33 @@ export const projects: {
       ],
     },
     {
+      title: "Esmart Website & Student Portal",
+      summary:
+        "Marketing site for Esmart English Education plus its student report portal, where the admin manages classes, students, certificates and cash flow.",
+      tags: ["Astro", "Admin dashboard", "Cash management", "Responsive"],
+      context: "PT Trisan Esa Cipta",
+      role: "Fullstack Developer",
+      details: [
+        "Static-first landing page built with Astro, presenting the institution, its programs and testimonials, with links to enrollment and the student portal.",
+        "Student report system behind a login, with an admin dashboard showing student, teacher and class totals and a daily class schedule.",
+        "Cash management for tuition and registration income and operational expenses, with a live summary of balance and net cash flow.",
+        "Admin sections for user accounts, classes and students, programs, per-class student reports and certificate issuing.",
+        "Responsive layouts for both the website and the portal, on desktop and mobile.",
+      ],
+      visual: "landing",
+      images: [
+        { src: "projects/esmart-portal-home.webp", alt: "Esmart English Education landing page hero" },
+        { src: "projects/esmart-portal-about.webp", alt: "Landing page About Us section with vision and mission" },
+        { src: "projects/esmart-portal-login.webp", alt: "Student report system login screen" },
+        { src: "projects/esmart-portal-dashboard.webp", alt: "Student portal admin dashboard with student, teacher and class totals and a cash management summary (names and amounts blurred)" },
+        { src: "projects/esmart-portal-mobile-home.webp", alt: "Esmart on mobile: landing page", fit: "contain" },
+        { src: "projects/esmart-portal-mobile-menu.webp", alt: "Esmart on mobile: navigation menu", fit: "contain" },
+        { src: "projects/esmart-portal-mobile-about.webp", alt: "Esmart on mobile: About Us section", fit: "contain" },
+        { src: "projects/esmart-portal-mobile-login.webp", alt: "Student portal on mobile: login", fit: "contain" },
+        { src: "projects/esmart-portal-mobile-dashboard.webp", alt: "Student portal on mobile: admin dashboard (amounts blurred)", fit: "contain" },
+      ],
+    },
+    {
       title: "SOD Architect Website",
       summary:
         "Landing page and portfolio site for SOD, the architecture division of PT Trisan Esa Cipta — an Astro frontend with a Laravel + Filament admin for managing portfolio projects and careers.",
@@ -295,7 +322,7 @@ export const experience: Role[] = [
   {
     role: "Fullstack Developer",
     company: "PT Trisan Esa Cipta",
-    place: "Palembang · On-site",
+    place: "Palembang, Indonesia · On-site · Full-time",
     period: "Sep 2023 — Present",
     points: [
       "Built a platform connecting entrepreneurs with investors using Laravel 10, Blade and SASS, adding asynchronous features to make the experience smoother.",
@@ -316,6 +343,7 @@ export const experience: Role[] = [
       "Hunispace",
       "Face-ID Attendance",
       "Esmart Predictive Test",
+      "Esmart Website & Student Portal",
       "SOD Architect Website",
       "Construction Monitoring System",
     ],
@@ -323,6 +351,7 @@ export const experience: Role[] = [
   {
     role: "Full-Stack AI Engineer",
     company: "Vital Signals Studio",
+    place: "Sydney, Australia · Remote · Freelance",
     period: "Feb 2026 — Present",
     points: [
       "Developed responsive Shopify storefronts with Liquid, JavaScript and SCSS, integrating REST APIs and webhooks to sync products, orders and inventory.",
@@ -338,7 +367,7 @@ export const experience: Role[] = [
   {
     role: "AI/NLP Engineer",
     company: "Universitas Sriwijaya",
-    place: "Remote · Contract",
+    place: "Indralaya, Indonesia · Remote · Contract",
     period: "Jan 2026 — Jul 2026",
     points: [
       "Built an NLP pipeline that automatically classifies Indonesian news articles into UN SDG categories for the university's World Class University dashboard.",
@@ -353,7 +382,7 @@ export const experience: Role[] = [
   {
     role: "Linux System Administrator",
     company: "Marco Digital Partner",
-    place: "Palembang",
+    place: "Palembang, Indonesia · Hybrid · Full-time",
     period: "Jul 2022 — Nov 2023",
     points: [
       "Rebuilt, maintained and backed up the company server's web files every day.",
@@ -364,15 +393,23 @@ export const experience: Role[] = [
   {
     role: "CMS Developer",
     company: "Marco Digital Partner",
-    place: "Palembang",
+    place: "Palembang, Indonesia · Hybrid · Full-time",
     period: "Apr 2022 — Nov 2023",
     points: ["Developed custom WordPress templates matched to each client's site design and branding."],
     tags: ["WordPress", "PHP", "MySQL"],
   },
   {
+    role: "Multimedia Intern",
+    company: "Universitas Sriwijaya",
+    place: "Indralaya, Indonesia · Hybrid · Internship",
+    period: "Feb 2022 — Jul 2022",
+    points: ["Six months at the Office of Cooperation and International Services, editing and designing posters in Photoshop."],
+    tags: ["Photoshop"],
+  },
+  {
     role: "Android Developer",
     company: "Marco IT Solution",
-    place: "Palembang · Contract",
+    place: "Palembang, Indonesia · Hybrid · Contract",
     period: "Sep 2021 — Aug 2022",
     points: [
       "Developed a Kotlin app that diagnoses computer and laptop hardware failures using an expert-system technique.",
@@ -382,17 +419,9 @@ export const experience: Role[] = [
     projects: ["Hardware Diagnosis App"],
   },
   {
-    role: "Multimedia Intern",
-    company: "Universitas Sriwijaya",
-    place: "Indralaya · Internship",
-    period: "Feb 2022 — Jul 2022",
-    points: ["Six months at the Office of Cooperation and International Services, editing and designing posters in Photoshop."],
-    tags: ["Photoshop"],
-  },
-  {
     role: "Web Developer",
     company: "Dezainla",
-    place: "Palembang · Contract",
+    place: "Palembang, Indonesia · On-site · Contract",
     period: "Dec 2020 — Jun 2021",
     points: ["Designed and built an employee and payroll information system with CodeIgniter 3 and deployed it on a VPS (OpenVZ)."],
     tags: ["CodeIgniter 3", "MySQL", "CSS", "VPS"],
@@ -400,7 +429,7 @@ export const experience: Role[] = [
   {
     role: "UI Designer",
     company: "Marco Digital Partner",
-    place: "Palembang · Internship",
+    place: "Palembang, Indonesia · Hybrid · Internship",
     period: "Dec 2020 — Jan 2021",
     points: ["Learned to design and develop websites with WordPress."],
     tags: ["WordPress", "UI Design"],
